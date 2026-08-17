@@ -1,6 +1,10 @@
 import { Router } from "express";
 import { AttendanceController } from "../controllers/AttendanceController.js";
 import {
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
+
   validateBulkAttendance,
   validateAttendanceCorrection,
 } from "../middlewares/validateAttendance.js";
